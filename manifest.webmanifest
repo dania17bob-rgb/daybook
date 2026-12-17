@@ -9,9 +9,8 @@
   "display_override": [
     "standalone"
   ],
-  "orientation": "portrait",
-  "background_color": "#191919",
-  "theme_color": "#191919",
+  "background_color": "#F8F7F4",
+  "theme_color": "#F8F7F4",
   "icons": [
     {
       "src": "/daybook/icon.png",
